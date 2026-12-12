@@ -1,0 +1,41 @@
+{
+  "test_auc": NaN,
+  "confusion_matrix": [
+    [
+      0,
+      0
+    ],
+    [
+      518,
+      654
+    ]
+  ],
+  "report": {
+    "normal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "pcos": {
+      "precision": 1.0,
+      "recall": 0.5580204778156996,
+      "f1-score": 0.7163198247535597,
+      "support": 1172.0
+    },
+    "accuracy": 0.5580204778156996,
+    "macro avg": {
+      "precision": 0.5,
+      "recall": 0.2790102389078498,
+      "f1-score": 0.35815991237677985,
+      "support": 1172.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 0.5580204778156996,
+      "f1-score": 0.7163198247535597,
+      "support": 1172.0
+    }
+  },
+  "n_test": 1172
+}

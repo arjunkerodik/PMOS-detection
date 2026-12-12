@@ -1,0 +1,44 @@
+# Secrets & environment files
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Expo / Web builds
+.expo/
+**/.expo/
+dist/
+**/dist/
+web-build/
+**/web-build/
+expo-env.d.ts
+**/expo-env.d.ts
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Generated / temporary backend files
+pcos-backend/uploads/
+pcos-backend/static/heatmap_*.png
+pcos-ai-app/backend/uploads/
+pcos-ai-app/backend/static/
+
+# Large training dataset & scratch folders
+PCOS/
+New folder/
+frontend/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
